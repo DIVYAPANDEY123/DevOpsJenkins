@@ -1,0 +1,11 @@
+127.0.0.1 - - [27/Apr/2026:12:46:03 +0530] "GET / HTTP/1.1" 404 752
+0:0:0:0:0:0:0:1 - - [27/Apr/2026:12:46:04 +0530] "GET /CookieDemo/index.jsp HTTP/1.1" 200 279
+0:0:0:0:0:0:0:1 - - [27/Apr/2026:12:46:04 +0530] "GET /favicon.ico HTTP/1.1" 404 763
+0:0:0:0:0:0:0:1 - - [27/Apr/2026:12:46:18 +0530] "GET /CookieDemo/index.jsp HTTP/1.1" 200 279
+0:0:0:0:0:0:0:1 - - [27/Apr/2026:12:46:25 +0530] "GET /CookieDemo/CookiesDemo.jsp?usernm=divya HTTP/1.1" 200 278
+0:0:0:0:0:0:0:1 - - [27/Apr/2026:13:01:42 +0530] "GET /CookieDemo/index.jsp HTTP/1.1" 200 279
+0:0:0:0:0:0:0:1 - - [27/Apr/2026:13:01:53 +0530] "GET /CookieDemo/CookiesDemo.jsp?usernm=charul HTTP/1.1" 200 279
+127.0.0.1 - - [27/Apr/2026:14:02:07 +0530] "GET / HTTP/1.1" 404 752
+0:0:0:0:0:0:0:1 - - [27/Apr/2026:14:02:08 +0530] "GET /CookieDemo/index.jsp HTTP/1.1" 200 279
+0:0:0:0:0:0:0:1 - - [27/Apr/2026:14:02:08 +0530] "GET /favicon.ico HTTP/1.1" 404 763
+0:0:0:0:0:0:0:1 - - [27/Apr/2026:14:03:12 +0530] "GET /CookieDemo/CookiesDemo.jsp?usernm=divya HTTP/1.1" 200 277

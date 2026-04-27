@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;CookieDemo/src/main/webapp/session.jsp&apos; to &apos;CookiesDemo.jsp&apos;" description="Rename resource &apos;session.jsp&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="src/main/webapp/session.jsp" name="CookiesDemo.jsp" stamp="1777273350362" updateReferences="true"/>
+</session>
